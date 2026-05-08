@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ping Pong Futurista</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <!-- Floating background orb -->
+    <div class="orb2"></div>
+
+    <!-- Game wrapper -->
+    <div class="game-wrapper" id="gameWrapper">
+        <div class="game-container" id="gameContainer">
+            <!-- Scoreboard -->
+            <div class="scoreboard">
+                <div class="score-panel player" id="playerPanel">
+                    <span class="score-label">Tú</span>
+                    <span class="score-value" id="playerScore">0</span>
+                </div>
+                <span class="score-divider">:</span>
+                <div class="score-panel ai" id="aiPanel">
+                    <span class="score-label">IA</span>
+                    <span class="score-value" id="aiScore">0</span>
+                </div>
+            </div>
+
+            <!-- Canvas -->
+            <canvas id="gameCanvas" width="800" height="500" aria-label="Ping Pong Game Arena"></canvas>
+
+            <!-- Overlay for messages -->
+            <div class="overlay" id="overlay">
+                <div class="overlay-message" id="overlayMessage">PINGPONG 2026</div>
+                <div class="overlay-sub" id="overlaySub">Mueve el ratón o toca para jugar</div>
+                <button class="overlay-btn" id="overlayBtn">▶ Iniciar</button>
+            </div>
+
+            <!-- Instructions -->
+            <div class="instructions">
+                <span><span class="key-icon">🖱</span> Ratón / Dedo</span>
+                <span><span class="key-icon">W</span> <span class="key-icon">S</span> Teclas</span>
+                <span><span class="key-icon">Space</span> Pausa</span>
+                <span>🏓 Al mejor de 11</span>
+            </div>
+        </div>
+    </div>
+
+
+<script src="main.js"></script>
+
+</body>
+</html>
